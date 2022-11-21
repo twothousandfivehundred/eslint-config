@@ -1,15 +1,21 @@
 # ESLINT CONFIG TWOTHOUSANDFIVEHUNDRED
 
-This is our [shareable eslint configuration](https://eslint.org/docs/developer-guide/shareable-configs) to be used for all JavaScript and TypeScript projects.
+This is our
+[shareable eslint configuration](https://eslint.org/docs/developer-guide/shareable-configs)
+to be used for all JavaScript and TypeScript projects.
 
-It enforces some sensible code styling guidelines and encourages consistency across our projects.
+It enforces some sensible code styling guidelines and encourages consistency
+across our projects.
 
 ## How to Use
 
-run:
-`npm install eslint-config-twothousandfivehundred --save-dev`
+1. Add the following to your package.json under devDependencies:
 
-then create `.eslintrc.js`:
+```
+"eslint-config-twothousandfivehundred": "git+ssh://git@github.com:twothousandfivehundred/eslint-config-twothousandfivehundred.git#v1.0.0"
+```
+
+2. Create `.eslintrc.js` with the following body:
 
 ```
 module.exports = {
