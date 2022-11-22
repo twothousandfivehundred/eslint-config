@@ -1,6 +1,3 @@
-require('eslint-plugin-prettier');
-require('eslint-config-airbnb');
-
 module.exports = {
   extends: ['airbnb', 'prettier'],
   plugins: ['prettier'],

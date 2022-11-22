@@ -1,7 +1,3 @@
-require('eslint-plugin-react');
-require('eslint-plugin-react-hooks');
-require('eslint-plugin-jsx-a11y');
-
 module.exports = {
   extends: ['plugin:react/recommended'],
   plugins: ['react'],

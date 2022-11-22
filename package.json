@@ -1,6 +1,6 @@
 {
-  "name": "eslint-config-twothousandfivehundred",
-  "version": "1.0.1",
+  "name": "@twothousandfivehundred/eslint-config",
+  "version": "1.0.2",
   "description": "eslint config for twothousandfivehundred projects.",
   "main": ".eslintrc.js",
   "scripts": {
@@ -8,7 +8,7 @@
   },
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/twothousandfivehundred/eslint-config-twothousandfivehundred.git"
+    "url": "git+https://github.com/twothousandfivehundred/eslint-config.git"
   },
   "keywords": [
     "eslint"
@@ -16,15 +16,14 @@
   "author": "joecoady",
   "license": "ISC",
   "bugs": {
-    "url": "https://github.com/twothousandfivehundred/eslint-config-twothousandfivehundred/issues"
+    "url": "https://github.com/twothousandfivehundred/eslint-config/issues"
   },
-  "homepage": "https://github.com/twothousandfivehundred/eslint-config-twothousandfivehundred#readme",
+  "homepage": "https://github.com/twothousandfivehundred/eslint-config#readme",
   "devDependencies": {
     "prettier": "^2.7.1"
   },
   "dependencies": {
     "@typescript-eslint/eslint-plugin": "^5.44.0",
-    "eslint": "^8.26.0",
     "eslint-config-airbnb": "^19.0.4",
     "eslint-config-prettier": "^8.5.0",
     "eslint-plugin-import": "^2.26.0",
