@@ -1,0 +1,20 @@
+require('eslint-plugin-react');
+require('eslint-plugin-react-hooks');
+require('eslint-plugin-jsx-a11y');
+
+module.exports = {
+  extends: ['plugin:react/recommended'],
+  plugins: ['react'],
+  rules: {
+    'react/function-component-definition': 'off',
+    'react/react-in-jsx-scope': 'off',
+    'react/jsx-one-expression-per-line': 'off',
+
+    // Anoying rules that slow dev
+    'react/no-unused-prop-types': 'off',
+
+    // I know what i am doing
+    'jsx-a11y/click-events-have-key-events': 'off',
+    'jsx-a11y/no-static-element-interactions': 'off',
+  },
+};

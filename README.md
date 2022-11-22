@@ -19,6 +19,6 @@ across our projects.
 
 ```
 module.exports = {
-  extends: [ "eslint-config-twothousandfivehundred" ]
+  extends: [ "twothousandfivehundred" ]
 }
 ```
