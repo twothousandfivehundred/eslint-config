@@ -1,11 +1,11 @@
-require('eslint-plugin-prettier');
-require('eslint-plugin-airbnb');
-require('eslint-plugin-simple-import-sort');
-require('eslint-plugin-jest');
-require('@typescript-eslint');
-require('eslint-plugin-react');
-require('eslint-plugin-react-hooks');
-require('eslint-plugin-jsx-a11y');
+// require('eslint-plugin-prettier');
+// require('eslint-config-airbnb');
+// require('eslint-plugin-simple-import-sort');
+// require('eslint-plugin-jest');
+// require('@typescript-eslint');
+// require('eslint-plugin-react');
+// require('eslint-plugin-react-hooks');
+// require('eslint-plugin-jsx-a11y');
 
 module.exports = {
   extends: [

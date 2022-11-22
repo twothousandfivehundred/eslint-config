@@ -19,10 +19,10 @@
     "url": "https://github.com/twothousandfivehundred/eslint-config-twothousandfivehundred/issues"
   },
   "homepage": "https://github.com/twothousandfivehundred/eslint-config-twothousandfivehundred#readme",
+  "devDependencies": {
+    "prettier": "^2.7.1"
+  },
   "dependencies": {
-    "@types/react": "^17.0.27",
-    "@types/react-dom": "^17.0.9",
-    "@types/three": "^0.139.0",
     "@typescript-eslint/eslint-plugin": "^5.44.0",
     "eslint": "^8.26.0",
     "eslint-config-airbnb": "^19.0.4",
@@ -33,7 +33,6 @@
     "eslint-plugin-prettier": "^4.2.1",
     "eslint-plugin-react": "^7.31.10",
     "eslint-plugin-react-hooks": "^4.6.0",
-    "eslint-plugin-simple-import-sort": "^8.0.0",
-    "prettier": "^2.7.1"
+    "eslint-plugin-simple-import-sort": "^8.0.0"
   }
 }
