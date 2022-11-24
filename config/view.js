@@ -5,6 +5,13 @@ module.exports = {
     'react/function-component-definition': 'off',
     'react/react-in-jsx-scope': 'off',
     'react/jsx-one-expression-per-line': 'off',
+    'react/jsx-filename-extension': ['error',
+      {
+        'extensions': [
+          '.tsx'
+        ]
+      }
+    ],
 
     // Anoying rules that slow dev
     'react/no-unused-prop-types': 'off',
