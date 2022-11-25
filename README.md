@@ -12,7 +12,7 @@ across our projects.
 install using npm
 
 ```sh
-npm i github:twothousandfivehundred/eslint-config-twothousandfivehundred --save-dev
+npm i github:twothousandfivehundred/eslint-config --save-dev
 ```
 
 2. Create `.eslintrc.js` with the following body:
