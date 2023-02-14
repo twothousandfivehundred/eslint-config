@@ -6,5 +6,6 @@ module.exports = {
     './config/view.js',
     './config/testing.js',
     './config/overrides.js',
+    './config/generators.js',
   ],
 };
