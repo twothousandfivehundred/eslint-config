@@ -1,6 +1,6 @@
 {
   "name": "@twothousandfivehundred/eslint-config",
-  "version": "1.0.6",
+  "version": "1.0.7",
   "description": "eslint config for twothousandfivehundred projects.",
   "main": ".eslintrc.js",
   "scripts": {
@@ -20,18 +20,18 @@
   },
   "homepage": "https://github.com/twothousandfivehundred/eslint-config#readme",
   "devDependencies": {
-    "prettier": "^2.7.1"
+    "prettier": "^3.2.4"
   },
   "dependencies": {
     "@typescript-eslint/eslint-plugin": "6.19.1",
     "eslint-config-airbnb": "^19.0.4",
-    "eslint-config-prettier": "^8.5.0",
-    "eslint-plugin-import": "^2.26.0",
+    "eslint-config-prettier": "^9.1.0",
+    "eslint-plugin-import": "^2.29.1",
     "eslint-plugin-jest": "^27.6.3",
-    "eslint-plugin-jsx-a11y": "^6.6.1",
-    "eslint-plugin-prettier": "^4.2.1",
-    "eslint-plugin-react": "^7.31.10",
+    "eslint-plugin-jsx-a11y": "^6.8.0",
+    "eslint-plugin-prettier": "^5.1.3",
+    "eslint-plugin-react": "^7.33.2",
     "eslint-plugin-react-hooks": "^4.6.0",
-    "eslint-plugin-simple-import-sort": "^8.0.0"
+    "eslint-plugin-simple-import-sort": "^10.0.0"
   }
 }
