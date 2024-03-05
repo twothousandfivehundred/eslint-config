@@ -1,6 +1,6 @@
 module.exports = {
   extends: ['airbnb', 'prettier'],
-  plugins: ['prettier'],
+  plugins: ['prettier', '@eslint-community/eslint-comments'],
   env: {
     browser: true,
     es2021: true,

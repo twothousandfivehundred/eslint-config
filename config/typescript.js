@@ -4,12 +4,19 @@ module.exports = {
   plugins: ['@typescript-eslint'],
   rules: {
     '@typescript-eslint/no-shadow': 'error',
-    '@typescript-eslint/no-unused-vars': 'off',
+    '@typescript-eslint/no-unused-vars': [
+      'warn',
+      {
+        argsIgnorePattern: '^_',
+        varsIgnorePattern: '^_',
+        caughtErrorsIgnorePattern: '^_',
+      },
+    ],
 
     'import/no-unresolved': 'off',
-    'import/extensions': ['error', { 'ts': 'never', 'tsx': 'never' }],
+    'import/extensions': ['error', { ts: 'never', tsx: 'never' }],
 
     'no-shadow': 'off',
-    '@typescript-eslint/no-shadow': 'error'
+    '@typescript-eslint/no-shadow': 'error',
   },
 };
