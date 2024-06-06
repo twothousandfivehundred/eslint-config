@@ -17,6 +17,5 @@ module.exports = {
     'import/extensions': ['error', { ts: 'never', tsx: 'never' }],
 
     'no-shadow': 'off',
-    '@typescript-eslint/no-shadow': 'error',
   },
 };

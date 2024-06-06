@@ -5,12 +5,11 @@ module.exports = {
     'react/function-component-definition': 'off',
     'react/react-in-jsx-scope': 'off',
     'react/jsx-one-expression-per-line': 'off',
-    'react/jsx-filename-extension': ['error',
+    'react/jsx-filename-extension': [
+      'error',
       {
-        'extensions': [
-          '.tsx'
-        ]
-      }
+        extensions: ['.tsx'],
+      },
     ],
 
     // Anoying rules that slow dev

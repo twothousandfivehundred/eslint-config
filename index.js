@@ -4,6 +4,7 @@ module.exports = {
     './config/imports.js',
     './config/typescript.js',
     './config/view.js',
+    './config/e2e.js',
     './config/testing.js',
     './config/overrides.js',
     './config/generators.js',
