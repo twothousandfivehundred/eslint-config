@@ -8,5 +8,6 @@ module.exports = {
     './config/testing.js',
     './config/overrides.js',
     './config/generators.js',
+    './config/storybook.js',
   ],
 };
