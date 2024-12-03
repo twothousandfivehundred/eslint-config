@@ -18,5 +18,8 @@ module.exports = {
     // I know what i am doing
     'jsx-a11y/click-events-have-key-events': 'off',
     'jsx-a11y/no-static-element-interactions': 'off',
+
+    // This should not need to be turned off, its deprecated...
+    "react/require-default-props": "off",
   },
 };

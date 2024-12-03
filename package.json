@@ -1,6 +1,6 @@
 {
   "name": "@twothousandfivehundred/eslint-config",
-  "version": "1.0.11",
+  "version": "1.0.12",
   "description": "eslint config for twothousandfivehundred projects.",
   "main": ".eslintrc.js",
   "scripts": {
