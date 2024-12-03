@@ -20,6 +20,6 @@ module.exports = {
     'jsx-a11y/no-static-element-interactions': 'off',
 
     // This should not need to be turned off, its deprecated...
-    "react/require-default-props": "off",
+    'react/require-default-props': 'off',
   },
 };
