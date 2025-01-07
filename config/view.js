@@ -11,6 +11,13 @@ module.exports = {
         extensions: ['.tsx'],
       },
     ],
+    'react/jsx-sort-props': [
+      'error',
+      {
+        ignoreCase: true,
+        reservedFirst: true,
+      },
+    ],
 
     // Anoying rules that slow dev
     'react/no-unused-prop-types': 'off',
